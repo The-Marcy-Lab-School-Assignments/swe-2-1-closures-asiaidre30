@@ -47,22 +47,21 @@ const makeGradeTracker = () => {
 
   const addGrade = (grade) => {
     if (grade >= 0 && grade <= 100)
-      Grades.push(grade);
+      grades.push(grade);
     return true;
   }
   return false;
 };
 const getAverage = () => {
   if (grades.length === 0) return 0;
-
   const sum = grades.reduce((total, g) => total + g, 0);
   return sum / grades.length;
 };
 return {
   addGrade,
   getAverage
+}
 
-};
 
 const makeShoppingList = () => {
 
